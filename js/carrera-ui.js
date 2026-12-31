@@ -76,10 +76,53 @@
     catch { return String(val).slice(0, 10); }
   }
 
+  function showUpdateBanner(worker, onReload) {
+    if (document.getElementById('educonnect-update-banner')) return;
+    const bar = document.createElement('div');
+    bar.id = 'educonnect-update-banner';
+    bar.setAttribute('role', 'status');
+    bar.style.cssText = 'position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:10000;width:min(94vw,520px);background:#0f172a;color:#f8fafc;border:1px solid rgba(251,191,36,.65);border-radius:14px;padding:12px 14px;box-shadow:0 16px 36px rgba(0,0,0,.55);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:Inter,system-ui,sans-serif;font-size:13px;';
+    bar.innerHTML = '<div style="display:flex;align-items:center;gap:8px;flex:1;min-width:190px"><span style="font-size:18px">🔄</span><span><strong>Nueva versión disponible.</strong> Actualiza para que todo funcione correctamente.</span></div><div style="display:flex;gap:6px;flex-shrink:0"><button id="edu-btn-later" type="button" style="background:transparent;color:#cbd5e1;border:1px solid rgba(148,163,184,.4);border-radius:9px;padding:6px 10px;font-size:12px;font-weight:600;cursor:pointer">Luego</button><button id="edu-btn-update" type="button" style="background:#f59e0b;color:#0f172a;border:none;border-radius:9px;padding:6px 12px;font-size:12px;font-weight:800;cursor:pointer">Actualizar ahora</button></div>';
+    document.body.appendChild(bar);
+    bar.querySelector('#edu-btn-later').addEventListener('click', () => bar.remove());
+    bar.querySelector('#edu-btn-update').addEventListener('click', (ev) => {
+      ev.currentTarget.disabled = true;
+      ev.currentTarget.textContent = 'Actualizando...';
+      if (worker) {
+        worker.postMessage({ type: 'SKIP_WAITING' });
+        setTimeout(onReload, 1800);
+      } else {
+        onReload();
+      }
+    });
+  }
+
   function registerSW() {
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
-    }
+    if (!('serviceWorker' in navigator)) return;
+    let refreshing = false;
+    const doReload = () => {
+      if (refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    };
+    navigator.serviceWorker.addEventListener('controllerchange', doReload);
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then((reg) => {
+      if (reg.waiting && navigator.serviceWorker.controller) {
+        showUpdateBanner(reg.waiting, doReload);
+      }
+      reg.addEventListener('updatefound', () => {
+        const nw = reg.installing;
+        if (!nw) return;
+        nw.addEventListener('statechange', () => {
+          if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+            showUpdateBanner(nw, doReload);
+          }
+        });
+      });
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) reg.update().catch(() => {});
+      });
+    }).catch(() => {});
   }
 
   window.CarreraUI = { esc, normText, toast, applyTheme, loadCarrera, statusBadge, fmtDate, registerSW };
