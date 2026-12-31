@@ -1,0 +1,467 @@
+{
+  "academia": {
+    "nombre": "EduConnectRubén",
+    "nombreCompleto": "Academia Educativa «EduConnectRubén»",
+    "autor": "Prof. Rubén Condori Lazo",
+    "pais": "Bolivia",
+    "edicion": "Edición Oficial 2026–2027",
+    "estandar": "v22.2",
+    "portalUrl": "https://educonnectruben-portal.netlify.app/#carreras",
+    "promptsAppUrl": "https://prompts-notebook-lm-p0zl.netlify.app/"
+  },
+  "carrera": {
+    "numero": "11",
+    "codigo": "GAS",
+    "nombre": "Gastronomía, Repostería y Negocio de Comida",
+    "emoji": "👨‍🍳",
+    "enfoque": "Higiene y manipulación de alimentos, cocina base rentable, panadería/repostería, costeo de recetas y ventas por delivery.",
+    "salida": "Emprendimiento de comidas, repostería por pedido, catering familiar y dark kitchen.",
+    "nota": "BPM, cadena de frío, prevención de quemaduras, cortes y control de gas.",
+    "completados": 0,
+    "totalModulos": 20,
+    "driveUrl": "https://drive.google.com/drive/folders/1ULrnD8_NShVJ_kFQtK72UCkTqsDd013N",
+    "mallaPdf": "https://drive.google.com/file/d/1Kc2Qzsh1MbkgLsi-vNVTFTRdgETJnoSx/view",
+    "mallaDoc": "https://docs.google.com/document/d/1wl6XYVxyZ7y2_ZfP1Dk49I1WvXa5hYyo3NpYuniSQFs/edit",
+    "area": {
+      "id": "C",
+      "titulo": "Área C",
+      "nombre": "Oficios Técnicos",
+      "color": "#1E8449",
+      "dark": "#11522D",
+      "soft": "rgba(30, 132, 73, 0.14)",
+      "border": "rgba(52, 211, 153, 0.42)",
+      "glow": "#34D399",
+      "emoji": "🛠️"
+    }
+  },
+  "semestres": [
+    {
+      "numero": 1,
+      "titulo": "Semestre 1 — Nivel Técnico Básico",
+      "driveUrl": "https://drive.google.com/drive/folders/1WvMJ-ZV380_UYnc2NW3IZiFWGGO-__va",
+      "modulos": [
+        {
+          "numero": 1,
+          "localNum": 1,
+          "semestre": 1,
+          "titulo": "Higiene y BPM",
+          "label": "Módulo 1: Higiene y BPM",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WvMJ-ZV380_UYnc2NW3IZiFWGGO-__va",
+          "temas": [
+            "GAS-S1-M1-T1: Lavado, Uniforme y Orden en Cocina",
+            "GAS-S1-M1-T2: Contaminación Cruzada y Tablas",
+            "GAS-S1-M1-T3: Cadena de Frío y Conservación",
+            "GAS-S1-M1-T4: Seguridad con Gas y Fuego"
+          ]
+        },
+        {
+          "numero": 2,
+          "localNum": 2,
+          "semestre": 1,
+          "titulo": "Cortes y Herramientas",
+          "label": "Módulo 2: Cortes y Herramientas",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WvMJ-ZV380_UYnc2NW3IZiFWGGO-__va",
+          "temas": [
+            "GAS-S1-M2-T1: Cuchillos Esenciales y Afilado",
+            "GAS-S1-M2-T2: Técnicas de Corte Seguras",
+            "GAS-S1-M2-T3: Mise en Place Antes de Cocinar",
+            "GAS-S1-M2-T4: Ahorro de Tiempo y Mermas"
+          ]
+        },
+        {
+          "numero": 3,
+          "localNum": 3,
+          "semestre": 1,
+          "titulo": "Métodos de Cocción",
+          "label": "Módulo 3: Métodos de Cocción",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WvMJ-ZV380_UYnc2NW3IZiFWGGO-__va",
+          "temas": [
+            "GAS-S1-M3-T1: Calor Húmedo vs. Calor Seco",
+            "GAS-S1-M3-T2: Punto de Cocción en Carnes y Aves",
+            "GAS-S1-M3-T3: Fondos, Caldos y Salsas Madre",
+            "GAS-S1-M3-T4: Sabor, Sal y Balance Aromático"
+          ]
+        },
+        {
+          "numero": 4,
+          "localNum": 4,
+          "semestre": 1,
+          "titulo": "Cocina Diaria Rentable",
+          "label": "Módulo 4: Cocina Diaria Rentable",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WvMJ-ZV380_UYnc2NW3IZiFWGGO-__va",
+          "temas": [
+            "GAS-S1-M4-T1: Sopas y Cremas Rendidoras",
+            "GAS-S1-M4-T2: Segundos y Platos Económicos",
+            "GAS-S1-M4-T3: Ensaladas Frescas y Aderezos",
+            "GAS-S1-M4-T4: Porcionado Exacto para Negocio"
+          ]
+        },
+        {
+          "numero": 5,
+          "localNum": 5,
+          "semestre": 1,
+          "titulo": "Menú Semanal Base",
+          "label": "Módulo 5: Menú Semanal Base",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1WvMJ-ZV380_UYnc2NW3IZiFWGGO-__va",
+          "temas": [
+            "GAS-S1-M5-T1: Diseñar Menú de 5 Días",
+            "GAS-S1-M5-T2: Lista de Compras y Proveedores",
+            "GAS-S1-M5-T3: Emplatado Limpio y Apetitoso",
+            "GAS-S1-M5-T4: Proyecto Integrador Básico (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Semestre 2 — Nivel Técnico Auxiliar",
+      "driveUrl": "https://drive.google.com/drive/folders/1qhx0MtBIRx6rUO-EhgUFcywY_bv2-gr7",
+      "modulos": [
+        {
+          "numero": 6,
+          "localNum": 1,
+          "semestre": 2,
+          "titulo": "Panadería Artesanal",
+          "label": "Módulo 6: Panadería Artesanal",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qhx0MtBIRx6rUO-EhgUFcywY_bv2-gr7",
+          "temas": [
+            "GAS-S2-M1-T1: Ingredientes y Función de Cada Uno",
+            "GAS-S2-M1-T2: Amasado, Fermentado y Horneado",
+            "GAS-S2-M1-T3: Panes de Casa y Salados",
+            "GAS-S2-M1-T4: Conservación y Venta Fresca"
+          ]
+        },
+        {
+          "numero": 7,
+          "localNum": 2,
+          "semestre": 2,
+          "titulo": "Masas y Empanadas",
+          "label": "Módulo 7: Masas y Empanadas",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qhx0MtBIRx6rUO-EhgUFcywY_bv2-gr7",
+          "temas": [
+            "GAS-S2-M2-T1: Masas Quebradas y Rellenas",
+            "GAS-S2-M2-T2: Empanadas al Horno y Fritas",
+            "GAS-S2-M2-T3: Masas Dulces y Roles",
+            "GAS-S2-M2-T4: Armado en Lote para Eventos"
+          ]
+        },
+        {
+          "numero": 8,
+          "localNum": 3,
+          "semestre": 2,
+          "titulo": "Queques y Bizcochos",
+          "label": "Módulo 8: Queques y Bizcochos",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qhx0MtBIRx6rUO-EhgUFcywY_bv2-gr7",
+          "temas": [
+            "GAS-S2-M3-T1: Báscula, Tazas y Temperaturas",
+            "GAS-S2-M3-T2: Bizcochuelo Esponjoso Base",
+            "GAS-S2-M3-T3: Queques de Fruta, Cacao y Vainilla",
+            "GAS-S2-M3-T4: Errores Comunes y Soluciones"
+          ]
+        },
+        {
+          "numero": 9,
+          "localNum": 4,
+          "semestre": 2,
+          "titulo": "Tortas y Decoración",
+          "label": "Módulo 9: Tortas y Decoración",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qhx0MtBIRx6rUO-EhgUFcywY_bv2-gr7",
+          "temas": [
+            "GAS-S2-M4-T1: Almíbares y Rellenos Estables",
+            "GAS-S2-M4-T2: Crema Chantilly y Ganache",
+            "GAS-S2-M4-T3: Alisado, Boquillas y Presentación",
+            "GAS-S2-M4-T4: Transporte Seguro de Tortas"
+          ]
+        },
+        {
+          "numero": 10,
+          "localNum": 5,
+          "semestre": 2,
+          "titulo": "Mesa Dulce Rentable",
+          "label": "Módulo 10: Mesa Dulce Rentable",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1qhx0MtBIRx6rUO-EhgUFcywY_bv2-gr7",
+          "temas": [
+            "GAS-S2-M5-T1: Postres Fríos de Alta Rotación",
+            "GAS-S2-M5-T2: Cajas para Fechas Especiales",
+            "GAS-S2-M5-T3: Cálculo de Porciones por Evento",
+            "GAS-S2-M5-T4: Proyecto Integrador Auxiliar (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Semestre 3 — Nivel Técnico Medio I",
+      "driveUrl": "https://drive.google.com/drive/folders/1IlFFm377gHs6pVqaECwCV8L89oUw9Cno",
+      "modulos": [
+        {
+          "numero": 11,
+          "localNum": 1,
+          "semestre": 3,
+          "titulo": "Comida Rápida Pro",
+          "label": "Módulo 11: Comida Rápida Pro",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1IlFFm377gHs6pVqaECwCV8L89oUw9Cno",
+          "temas": [
+            "GAS-S3-M1-T1: Salsas de la Casa Memorables",
+            "GAS-S3-M1-T2: Hamburguesas y Sándwiches",
+            "GAS-S3-M1-T3: Alitas, Broaster y Acompañantes",
+            "GAS-S3-M1-T4: Rapidez en Horas Pico"
+          ]
+        },
+        {
+          "numero": 12,
+          "localNum": 2,
+          "semestre": 3,
+          "titulo": "Catering y Eventos",
+          "label": "Módulo 12: Catering y Eventos",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1IlFFm377gHs6pVqaECwCV8L89oUw9Cno",
+          "temas": [
+            "GAS-S3-M2-T1: Cálculo por Persona en Eventos",
+            "GAS-S3-M2-T2: Bandejas Frías y Calientes",
+            "GAS-S3-M2-T3: Armado, Higiene y Montaje",
+            "GAS-S3-M2-T4: Alquiler/Coordinación de Menaje"
+          ]
+        },
+        {
+          "numero": 13,
+          "localNum": 3,
+          "semestre": 3,
+          "titulo": "Conservación y Batch",
+          "label": "Módulo 13: Conservación y Batch",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1IlFFm377gHs6pVqaECwCV8L89oUw9Cno",
+          "temas": [
+            "GAS-S3-M3-T1: Etiquetado con Fecha y Lote",
+            "GAS-S3-M3-T2: Congelar Bases Sin Perder Sabor",
+            "GAS-S3-M3-T3: Enfriamiento Rápido Seguro",
+            "GAS-S3-M3-T4: Reducir Desperdicios en Cocina"
+          ]
+        },
+        {
+          "numero": 14,
+          "localNum": 4,
+          "semestre": 3,
+          "titulo": "Receta Estándar",
+          "label": "Módulo 14: Receta Estándar",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1IlFFm377gHs6pVqaECwCV8L89oUw9Cno",
+          "temas": [
+            "GAS-S3-M4-T1: Ficha Técnica y Gramajes",
+            "GAS-S3-M4-T2: Calcular Costo Unitario + Gas/Luz",
+            "GAS-S3-M4-T3: Margen, Precio de Venta y Combos",
+            "GAS-S3-M4-T4: Merma y Rendimiento Real"
+          ]
+        },
+        {
+          "numero": 15,
+          "localNum": 5,
+          "semestre": 3,
+          "titulo": "Menú Comercial",
+          "label": "Módulo 15: Menú Comercial",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1IlFFm377gHs6pVqaECwCV8L89oUw9Cno",
+          "temas": [
+            "GAS-S3-M5-T1: Ingeniería de Menú (Platos Estrella)",
+            "GAS-S3-M5-T2: Prueba de Degustación y Ajustes",
+            "GAS-S3-M5-T3: Control Diario de Insumos",
+            "GAS-S3-M5-T4: Proyecto Integrador Medio I (100 pts)"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "Semestre 4 — Nivel Técnico Medio II",
+      "driveUrl": "https://drive.google.com/drive/folders/1LdoztIFHN5xbx7yy7Hh4Ih6iemiLK3hd",
+      "modulos": [
+        {
+          "numero": 16,
+          "localNum": 1,
+          "semestre": 4,
+          "titulo": "Empaque y Delivery",
+          "label": "Módulo 16: Empaque y Delivery",
+          "colorNombre": "Rojo",
+          "colorHex": "#C62828",
+          "colorSoft": "rgba(198,40,40,0.16)",
+          "colorBorder": "rgba(248,113,113,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1LdoztIFHN5xbx7yy7Hh4Ih6iemiLK3hd",
+          "temas": [
+            "GAS-S4-M1-T1: Elegir Envases Térmicos y Eco",
+            "GAS-S4-M1-T2: Separar Fríos, Calientes y Salsas",
+            "GAS-S4-M1-T3: Sellado de Seguridad y Branding",
+            "GAS-S4-M1-T4: Tiempos y Rutas de Entrega"
+          ]
+        },
+        {
+          "numero": 17,
+          "localNum": 2,
+          "semestre": 4,
+          "titulo": "Finanzas de Cocina",
+          "label": "Módulo 17: Finanzas de Cocina",
+          "colorNombre": "Amarillo",
+          "colorHex": "#B7790A",
+          "colorSoft": "rgba(183,121,10,0.16)",
+          "colorBorder": "rgba(251,191,36,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1LdoztIFHN5xbx7yy7Hh4Ih6iemiLK3hd",
+          "temas": [
+            "GAS-S4-M2-T1: Registro de Ventas y Egresos",
+            "GAS-S4-M2-T2: Control de Inventario de Cocina",
+            "GAS-S4-M2-T3: Punto de Equilibrio del Menú",
+            "GAS-S4-M2-T4: Separar Ganancia de Capital"
+          ]
+        },
+        {
+          "numero": 18,
+          "localNum": 3,
+          "semestre": 4,
+          "titulo": "Marketing Gastronómico",
+          "label": "Módulo 18: Marketing Gastronómico",
+          "colorNombre": "Verde",
+          "colorHex": "#1E8449",
+          "colorSoft": "rgba(30,132,73,0.16)",
+          "colorBorder": "rgba(74,222,128,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1LdoztIFHN5xbx7yy7Hh4Ih6iemiLK3hd",
+          "temas": [
+            "GAS-S4-M3-T1: Fotografía de Comida con Celular",
+            "GAS-S4-M3-T2: Ofertas de Lanzamiento y Combos",
+            "GAS-S4-M3-T3: Pedidos Rápidos por WhatsApp",
+            "GAS-S4-M3-T4: Fidelizar Clientes Frecuentes"
+          ]
+        },
+        {
+          "numero": 19,
+          "localNum": 4,
+          "semestre": 4,
+          "titulo": "Normas y Permisos",
+          "label": "Módulo 19: Normas y Permisos",
+          "colorNombre": "Azul",
+          "colorHex": "#1A56C4",
+          "colorSoft": "rgba(26,86,196,0.16)",
+          "colorBorder": "rgba(96,165,250,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1LdoztIFHN5xbx7yy7Hh4Ih6iemiLK3hd",
+          "temas": [
+            "GAS-S4-M4-T1: Requisitos Sanitarios Base (Ref.)",
+            "GAS-S4-M4-T2: Carnet de Manipulador y Limpieza",
+            "GAS-S4-M4-T3: Alergias e Información al Cliente",
+            "GAS-S4-M4-T4: Control de Plagas y Ventilación"
+          ]
+        },
+        {
+          "numero": 20,
+          "localNum": 5,
+          "semestre": 4,
+          "titulo": "Negocio de Comida",
+          "label": "Módulo 20: Negocio de Comida",
+          "colorNombre": "Violeta",
+          "colorHex": "#6D28D9",
+          "colorSoft": "rgba(109,40,217,0.16)",
+          "colorBorder": "rgba(192,132,252,0.45)",
+          "estado": "PENDIENTE",
+          "notas": "",
+          "driveUrl": "https://drive.google.com/drive/folders/1LdoztIFHN5xbx7yy7Hh4Ih6iemiLK3hd",
+          "temas": [
+            "GAS-S4-M5-T1: Dark Kitchen vs. Local o Puesto",
+            "GAS-S4-M5-T2: Inversión Inicial y Equipos (Bs.)",
+            "GAS-S4-M5-T3: Menú Piloto + Venta de Prueba",
+            "GAS-S4-M5-T4: Proyecto Final y Defensa (100 pts)"
+          ]
+        }
+      ]
+    }
+  ]
+}
